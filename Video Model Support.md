@@ -24,7 +24,7 @@
     - FPS is model default.
     - Note that outputs are converted and shrunk to avoid wasting too much space / processor power on the docs page.
 - For image2video models, an era-appropriate text2image model is used and noted.
-- This is just the image test prompt from [Model Support](/docs/Model%20Support.md) but I swapped 'photo' to 'video', 'sitting' to 'walking', and 'holding' to 'carrying'. Goal is to achieve the same test as the image prompt does, but with a request for motion.
+- This is just the image test prompt from [Model Support](../Model-Support) but I swapped 'photo' to 'video', 'sitting' to 'walking', and 'holding' to 'carrying'. Goal is to achieve the same test as the image prompt does, but with a request for motion.
 - All generations are done on the base model of the relevant class, not on any finetune/lora/etc. Finetunes are likely to significantly change the qualitative capabilities, but unlikely to significantly change general ability to understand and follow prompts.
 - At time of writing, Hunyuan Video is the only properly good model. LTXV is really fast though.
 

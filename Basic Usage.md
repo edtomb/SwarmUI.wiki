@@ -32,7 +32,7 @@ If you have pre-existing Stable Diffusion files, you'll want to configure settin
 - If you have an Auto WebUI or ComfyUI folder with models in it, go to the `Server` tab then `Server Configuration` and set `ModelRoot` to the path to your UI's `models` dir, and set `SDModelFolder` to `Stable-diffusion` for Auto WebUI or `checkpoints` for ComfyUI.
 - Be sure to click the 'Save' button at the bottom when you're done (only visible if you've edited any settings)
 
-![img](/docs/images/servermodelpath.png)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/servermodelpath.png)
 
 ## Your First Image
 
@@ -43,12 +43,12 @@ If you have pre-existing Stable Diffusion files, you'll want to configure settin
     - You can also click the name of the model in the info bar just above those bottom tabs, and you'll get a quick-dropdown list of models, if you prefer that.
     - You can also click the bar separating the bottom tabs from the main area above it, and drag it down, to get it out of your way.
 
-![img](/docs/images/draggable.png)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/draggable.png)
 
 - Now, in the bottom-center, there's a text box that says `Type your prompt here...` - type something nice into this box, like `a photo of a cat`
 - Next either hit Enter, or click the purple `Generate` button
 
-![img](/docs/images/yourfirstprompt.png)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/yourfirstprompt.png)
 
 - If all went well, you should have a nice picture of a cat in the center of your screen!
 
@@ -65,7 +65,7 @@ So, you want *refined* images, huh? Well, if the first pass of generation is eno
 - Click Generate! Yup that's literally all you have to do. Easy, huh?
 - You can turn it off at any time by toggling the toggler on the group (right next to where it says `Refiner` as the group label).
 
-![img](/docs/images/refiners.png)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/refiners.png)
 
 ## Getting Advanced: Playing With Parameters
 
@@ -80,7 +80,7 @@ Prompting is, primarily, just text input. However, there are some special option
     - If using SDXL or UnClip, you can use *ReVision* by just dragging an image into the prompt box. This will have the model interpret the image (using ClipVision) and include it in the prompt.
     - You can do things like `<random:cat, dog>` to randomly select different options
     - You can type a `<` in the prompt box at any time to see some options
-    - See [Prompt Syntax](/docs/Features/Prompt%20Syntax.md) for more
+    - See [Prompt Syntax](../Features.Prompt-Syntax) for more
 
 ## We Gotta Go Faster: Add More Backends
 
@@ -114,14 +114,14 @@ What's the fun in testing changes one by one, when you can unleash your machine 
     - To get `Generate Image` back, swap the tool back to the blank space at the top of the tools list
 - Click the output link to view your grid as it comes
 
-![img](/docs/images/grids.png)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/grids.png)
 
 ## Combining Features
 
-- Want to use [IP-Adapter](/docs/Features/ImagePrompting.md) with a [Video](/docs/Features/Video.md)?
+- Want to use [IP-Adapter](../Features.ImagePrompting) with a [Video](../Features.Video)?
     - No problem! Just... do both! Swarm is so easy it's crazy sometimes - you can just enable multiple different features at the same time, and generally trust Swarm will automatically figure out how to combine them appropriately.
     - If you ever find a case that doesn't work, you can just [file an issue](https://github.com/mcmonkeyprojects/SwarmUI/issues) to get that fixed.
 
 ## Take It Further: Advanced Usage
 
-View more info about advanced usages in the [Advanced Usage](/docs/Advanced%20Usage.md) doc.
+View more info about advanced usages in the [Advanced Usage](../Advanced-Usage) doc.

@@ -1,6 +1,6 @@
 # SwarmUI API Documentation - BackendAPI
 
-> This is a subset of the API docs, see [/docs/API.md](/docs/API.md) for general info.
+> This is a subset of the API docs, see [../API](../API) for general info.
 
 API routes to manage the server's backends.
 

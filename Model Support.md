@@ -17,7 +17,7 @@
 [Flux.1](#black-forest-labs-flux1-models) | MMDiT | 2024 | Black Forest Labs | 12B | Modern, High Quality |
 [Lumina 2.0](#lumina-2) | NextDiT | 2025 | Alpha-VLLM | 2.6B | Modern, Decent Quality |
 
-- Video models are in [Video Model Support](/docs/Video%20Model%20Support.md)
+- Video models are in [Video Model Support](../Video-Model-Support)
 
 - [Alternative Model Formats](#alternative-model-formats)
     - [BnB NF4](#bits-and-bytes-nf4-format-models)
@@ -45,7 +45,7 @@
 
 ## Stable Diffusion v1 and v2
 
-![img](/docs/images/models/sd15.jpg)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/models/sd15.jpg)
 *(Above image is SDv1.5)*
 
 SDv1/SDv2 models work exactly as normal. Even legacy (pre-[ModelSpec](https://github.com/Stability-AI/ModelSpec) models are supported).
@@ -58,7 +58,7 @@ Under `Init Image` param group, checkmark `Use Inpainting Encode`.
 
 ## Stable Diffusion XL
 
-![img](/docs/images/models/sdxl.jpg)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/models/sdxl.jpg)
 
 SDXL models work as normal, with the bonus that by default enhanced inference settings will be used (eg scaled up rescond).
 
@@ -77,7 +77,7 @@ SegMind SSD-1B models work the same as SD models.
 
 ## Stable Diffusion 3
 
-![img](/docs/images/models/sd3m.jpg)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/models/sd3m.jpg)
 
 Stable Diffusion 3 Medium is supported and works as normal.
 
@@ -91,7 +91,7 @@ For upscaling with SD3, the `Refiner Do Tiling` parameter is highly recommended 
 
 ### Stable Diffusion 3.5 Large
 
-![img](/docs/images/models/sd35l.jpg)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/models/sd35l.jpg)
 
 - Stable Diffusion 3.5 Large is supported and works as normal, including both normal and Turbo variants.
 - The [TensorArt 3.5L TurboX](https://huggingface.co/tensorart/stable-diffusion-3.5-large-TurboX/tree/main) works too, just set `CFG Scale` to `1`, and `Steps` to `8`, and advanced `Sigma Shift` to `5`
@@ -101,7 +101,7 @@ For upscaling with SD3, the `Refiner Do Tiling` parameter is highly recommended 
 
 ### Stable Diffusion 3.5 Medium
 
-![img](/docs/images/models/sd35m.jpg)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/models/sd35m.jpg)
 
 - Stable Diffusion 3.5 Medium is supported and works as normal.
 - They behave approximately the same as the SD3 Medium models, including same settings and all.
@@ -111,7 +111,7 @@ For upscaling with SD3, the `Refiner Do Tiling` parameter is highly recommended 
 
 ## Stable Cascade
 
-![img](/docs/images/models/cascade.jpg)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/models/cascade.jpg)
 
 Stable Cascade is supported if you use the "ComfyUI Format" models (aka "All In One") https://huggingface.co/stabilityai/stable-cascade/tree/main/comfyui_checkpoints that come as a pair of `stage_b` and `stage_c` models.
 
@@ -121,7 +121,7 @@ Either model can be selected in the UI to use them, it will automatically use bo
 
 # PixArt Sigma
 
-![img](/docs/images/models/pixart-sigma-xl-2.jpg)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/models/pixart-sigma-xl-2.jpg)
 *(above image is PixArt Sigma XL 2 1024 MS)*
 
 The [PixArt Sigma MS models](https://huggingface.co/PixArt-alpha/PixArt-Sigma/tree/main) are supported in Swarm with a few setup steps.
@@ -140,7 +140,7 @@ These steps are not friendly to beginners (if PixArt gains popularity, likely mo
 
 # NVIDIA Sana
 
-![img](/docs/images/models/sana-1600m.jpg)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/models/sana-1600m.jpg)
 *(above image is Nvidia Sana 1600M 1024)*
 
 The [Nvidia Sana models](https://huggingface.co/Efficient-Large-Model/Sana_1600M_1024px) are supported in Swarm with a few setup steps.
@@ -159,7 +159,7 @@ These steps are not friendly to beginners (if Sana gains popularity, likely more
 
 # AuraFlow
 
-![img](/docs/images/models/auraflow-02.jpg)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/models/auraflow-02.jpg)
 *(above image is AuraFlow v0.2)*
 
 [Fal.ai's AuraFlow v0.1](https://huggingface.co/fal/AuraFlow/tree/main) and [v0.2](https://huggingface.co/fal/AuraFlow-v0.2) and v0.3 are supported in Swarm, but you must manually select architecture to use it.
@@ -172,11 +172,11 @@ Parameters and usage is the same as any other normal model.
 
 ### Flux Dev
 
-![img](/docs/images/models/flux-dev.jpg)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/models/flux-dev.jpg)
 
 ### Flux Schnell
 
-![img](/docs/images/models/flux-schnell.jpg)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/models/flux-schnell.jpg)
 
 ### Install
 
@@ -256,7 +256,7 @@ Parameters and usage is the same as any other normal model.
 
 # Lumina 2
 
-![img](/docs/images/models/lumina-2.png)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/models/lumina-2.png)
 *(Generated with the `highest degree of image-text alignment` preprompt, CFG=4, SigmaShift=6, Steps=20)*
 
 - Lumina 2 is an image diffusion transformer model, similar in structure to SD3/Flux/etc. rectified flow DiTs, with an LLM (Gemma 2 2B) as its input handler.
@@ -284,7 +284,7 @@ Parameters and usage is the same as any other normal model.
 
 # Video Models
 
-Video models are documented in [Video Model Support](/docs/Video%20Model%20Support.md)
+Video models are documented in [Video Model Support](../Video-Model-Support)
 
 # Alternative Model Formats
 

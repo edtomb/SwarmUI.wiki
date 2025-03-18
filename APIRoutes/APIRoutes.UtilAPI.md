@@ -1,6 +1,6 @@
 # SwarmUI API Documentation - UtilAPI
 
-> This is a subset of the API docs, see [/docs/API.md](/docs/API.md) for general info.
+> This is a subset of the API docs, see [../API](../API) for general info.
 
 General utility API routes.
 

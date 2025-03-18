@@ -1,6 +1,6 @@
 # SwarmUI API Documentation - BasicAPIFeatures
 
-> This is a subset of the API docs, see [/docs/API.md](/docs/API.md) for general info.
+> This is a subset of the API docs, see [../API](../API) for general info.
 
 Basic general API routes, primarily for users and session handling.
 

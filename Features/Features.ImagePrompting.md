@@ -13,7 +13,7 @@
 ## IP-Adapter
 
 - IP-Adapter is a technique developed by [TenCent AI Lab](https://github.com/tencent-ailab/IP-Adapter) to bias Stable Diffusion models strongly towards matching the content of an image.
-    - This is similar to [ControlNet](/docs/Features/ControlNet.md), but where ControlNets match images features (such as canny lines, depth maps, etc), IP Adapter matches vaguer concepts (such as the general concept of an image, or the face of a person, or etc).
+    - This is similar to [ControlNet](../Features.ControlNet), but where ControlNets match images features (such as canny lines, depth maps, etc), IP Adapter matches vaguer concepts (such as the general concept of an image, or the face of a person, or etc).
     - IP-Adapter support in Swarm is powered by a [ComfyUI addon developed by Matteo Spinelli aka cubiq](https://github.com/cubiq/ComfyUI_IPAdapter_plus). They've gone above and beyond in extended IP-Adapter beyond its initial state from TenCent. They have a [GitHub sponsors page](https://github.com/sponsors/cubiq) worth supporting if you use IP-Adapter often.
 - In a default Swarm install, you will have an "`Install IP Adapter`" button in the parameter list.
     - Simply click this button, and accept the confirmation prompt, to install IP-Adapter to your ComfyUI backend.
@@ -30,4 +30,4 @@
 # Style Models
 
 - Style models, such as Flux Redux, can be used through the same interface.
-    - See [the model support doc for Flux Redux specifics](/docs/Model%20Support.md#flux1-tools)
+    - See [the model support doc for Flux Redux specifics](../Model-Support#flux1-tools)

@@ -71,7 +71,7 @@ Before we begin, let's plan how we're going to set things up.
 - Repeat the following steps on every "Other Machine", that is EVERY MACHINE you're using EXCEPT the "Main Machine":
     - Install SwarmUI on the Other Machine, again per [the README, here](https://github.com/mcmonkeyprojects/SwarmUI#installing-on-windows), with one specific change:
         - During the Installer UI that appears on first boot, you will get an option asking `Who is this SwarmUI installation going to be used by?` - make sure to Select the `Just Yourself, with LAN access` option. This is essential to allow the Main Machine to connect remotely in to your Other Machine.
-        - ![img](/docs/images/lan-access.png)
+        - ![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/lan-access.png)
     - After it is installed, also configure any models/etc as desired.
         - Importantly, make sure any models you have on the Main Machine, you also copy to this Other Machine. These models must have the exact same filename and folder path.
             - For example, if you have `OfficialStableDiffusion/sd_xl_base_1.0.safetensors` on the Main Machine, you should have exactly the same `OfficialStableDiffusion/sd_xl_base_1.0.safetensors` on the Other Machine.
@@ -81,7 +81,7 @@ Before we begin, let's plan how we're going to set things up.
             - Make sure to run specific features. If you have GGUF models, run a GGUF model. If you're going to use IP-Adapter, run an IP-Adapter generation. This is to ensure required non-default backend features are installed and working.
     - Go to the tab `Server` -> `Server Info`, and look at the block labeled `Local Network`. Make note of the address it gives, this will be needed later.
         - It should look something like `http://192.168.50.17:7801`
-        - ![img](/docs/images/local-network.png)
+        - ![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/local-network.png)
         - (Note: if you're using a remotely-hosted server, do not use the local address here, use your server's remote address)
         - If this spot says `This server is only accessible from this computer.`, you forgot to enable LAN access during the install process. That's okay - go to `Server Configuration`, find `Network` -> `Host`, and set the value to `0.0.0.0`, then click `Save` at the bottom and restart Swarm.
         - If this spot does not have a valid local network address, you may need to check your router settings to correctly identify your local network. (If you get to this issue and are lost as to how to figure out router settings, unfortunately you're going a bit out of range of Swarm and into the complex world of networking technology, so you may need to do some google searching or support forum posting to figure it out.)
@@ -94,16 +94,16 @@ Before we begin, let's plan how we're going to set things up.
 - Return to your Main Machine, and repeat the following steps for each "Other Machine" you have:
     - First, from the Main Machine, open a web browser and connect to the Other Machine.
         - This is where you use that local IP you noted down earlier. Just paste (or retype) it your browser address bar (eg `http://192.168.50.17:7801`). If all goes well, you should see the other machine's generate page appear.
-        - ![img](/docs/images/remote-machine-open.png)
+        - ![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/remote-machine-open.png)
             - If it does not appear, something went wrong. Make sure (1) Swarm is running on that Other Machine, (2) your local address is correct, and (3) Swarm is not blocked by the firewall on the other machine.
         - Once you're sure it's working, close that tab, and open the Main Machine's local Swarm UI.
         - In your Main Machine's local Swarm UI (normally `localhost:7801`), go to the tab `Server` -> `Backends`
             - In this tab, at the top, there are buttons to add new backends - click `Swarm-API-Backend` and when it asks if you're sure click `Ok`
-            - ![img](/docs/images/add-swarm-backend.png)
+            - ![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/add-swarm-backend.png)
             - This will cause a new backend box to appear with editable settings.
                 - Feel free to replace the default name `Swarm-API-Backend` with a name that more clearly identifies which machine it is to you, for example `Living Room PC`
                 - In the box labeled `Address`, enter in the Other Machine's address as copied above (eg `http://192.168.50.17:7801`)
-                - ![img](/docs/images/config-swarm-backend.png)
+                - ![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/config-swarm-backend.png)
                 - Optionally check `AllowIdle` if that Other Machine will not always be turned on. This allows it to fail to connect without showing you any error. Leave it unchecked if you expect the machine will always be turned on.
                 - Then press `Save`, and wait for its borders to turn from Orange to Vibrant Green with the label `Running backend:`. Green indicates it is working properly.
                     - If it turned Red with the label `errored backend:`, something went wrong. Double-check your configuration, or see [Troubleshooting below](#troubleshooting). You can click the Pencil icon to edit the settings.
@@ -123,7 +123,7 @@ Before we begin, let's plan how we're going to set things up.
     - If you have a lot of machines, it may be a good idea to wait until this done and then hit Generate again and let that finish too. (sometimes with large networks a queue will be finished out by the first few machines to load before the others start loading). Repeat until there is no longer a `Waiting on model load...` message at the bottom when you hit generate.
 - Then, hit `Generate` again, and this time watch the status text in the bottom-center.
     - It should say something like `10 current generations, 4 running, 6 queued, (est. 3m 50s)...`
-    - ![img](/docs/images/queue-running.png)
+    - ![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/queue-running.png)
         - The `10 current generations` indicates how many images in total are being generated (in this case `10`)
         - The `4 running` indicates how many are currently assigned to a backend GPU (in this case `4` images are assigned). Note that generally by default 2 images get assigned to any GPU at a time, so `4 running` indicates that **2** backends are working.
         - The `6 queued` indicates how many images are not yet assigned and are waiting in a queue behind others (in this case `6`). You can generally expect queued+running to equal the total (4 + 6 = 10).

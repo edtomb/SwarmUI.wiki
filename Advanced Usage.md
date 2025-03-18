@@ -37,19 +37,19 @@ So, all those parameters aren't enough, you want MORE control? Don't worry, we g
 - If you have weird parameters, I highly recommend creating `Primitive` nodes and setting their title to something clear, and routing them to the inputs, so you can recognize them easily later.
 - Once you're done, make sure you have a single `Save Image` node at the end, then click the `Use This Workflow` button
 
-![img](/docs/images/usecomfy.png)
+![img](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/usecomfy.png)
 
 - Your parameter listing is now updated to parameters that are in your workflow. Recognized ones use their default parameter view, other ones get listed on their own with Node IDs or titles.
 - You can now generate images as normal, but it will automatically use your workflow. This applies to all generation features, including the Grid Generator tool - which has its axes list automatically updated to the workflow parameter list!
 - If you update the workflow in the comfy tab, you have to click `Use This Workflow` again to load your changes.
 - If you want to go back to normal and remove the comfy workflow, make sure your parameters list is scrolled up, as there's a `Disable Custom Comfy Workflow` button you can click there.
 
-More thorough information about custom Comfy Workflows will be in [Features/Custom Comfy Workflows](/docs/Features/Comfy-Workflows.md).
+More thorough information about custom Comfy Workflows will be in [Features/Custom Comfy Workflows](../Features.Comfy-Workflows).
 
 ## Triton, TorchCompile, SageAttention on Windows
 
 - If on Linux, probably just:
-    - Make sure you have updated torch, and follow [Troubleshooting Pip Install](/docs/Troubleshooting.md#i-need-to-install-something-with-pip) to `pip install -U triton sageattention`
+    - Make sure you have updated torch, and follow [Troubleshooting Pip Install](../Troubleshooting#i-need-to-install-something-with-pip) to `pip install -U triton sageattention`
     - and then edit the Backend to have `--use-sage-attention` under `ExtraArgs`
     - and maybe just works?
 - For Windows, it's a lot more effort, see below:
