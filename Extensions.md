@@ -7,11 +7,11 @@ In the future when more extensions exist, we'll build out more support for easil
 ### How To Install & Use Extensions
 
 - Extensions are distributed as git repos
-- Extensions go in `(Swarm)/src/Extensions`
+- Extensions go in `(Swarm)/mcmonkeyprojects/SwarmUI/tree/master/src/Extensions`
 - So, to install:
     - Close Swarm if it's running
     - find a repo you want, say eg `https://github.com/Quaggles/SwarmUI-FaceTools`
-    - open a terminal in `(Swarm)/src/Extensions`
+    - open a terminal in `(Swarm)/mcmonkeyprojects/SwarmUI/tree/master/src/Extensions`
     - run command `git clone (URL)`, eg `git clone https://github.com/Quaggles/SwarmUI-FaceTools`
     - Run Swarm's `update-windows.bat` (or equivalent script for your OS) (this is to trigger a rebuild so it actually applies the extension)
     - Start Swarm

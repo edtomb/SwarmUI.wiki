@@ -1,6 +1,6 @@
 # SwarmUI API Documentation - GridGeneratorExtension
 
-> This is a subset of the API docs, see [../API](../API) for general info.
+> This is a subset of the API docs, see [../API](./API) for general info.
 
 (CLASS DESCRIPTION NOT SET)
 

@@ -1,6 +1,6 @@
 # SwarmUI API Documentation - T2IAPI
 
-> This is a subset of the API docs, see [../API](../API) for general info.
+> This is a subset of the API docs, see [../API](./API) for general info.
 
 API routes for actual text-to-image processing and directly related features.
 

@@ -1,27 +1,27 @@
 # SwarmUI Documentation
 
-- [Basic Usage](../Basic-Usage) to learn how to get started.
-- [Why Use Swarm](../Why-Use-Swarm) to see what advanced Swarm offers you
-- [Advanced Usage](../Advanced-Usage) for various advanced usage topics (use from external device, comfy workflows, ...)
-- [Features](../Features.README) for a sub-listing of various specific Swarm features and how to use them.
-- [Docker](../Docker) for using SwarmUI inside a Docker container.
-- [Using more GPUs](../Using-More-GPUs) for more info about splitting generations between multiple GPUs.
-- [Model Support](../Model-Support) for details about support of different image model types.
-    - [Video Model Support](../Video-Model-Support) for details about video model types.
+- [Basic Usage](Basic-Usage) to learn how to get started.
+- [Why Use Swarm](Why-Use-Swarm) to see what advanced Swarm offers you
+- [Advanced Usage](Advanced-Usage) for various advanced usage topics (use from external device, comfy workflows, ...)
+- [Features](Features.README) for a sub-listing of various specific Swarm features and how to use them.
+- [Docker](Docker) for using SwarmUI inside a Docker container.
+- [Using more GPUs](Using-More-GPUs) for more info about splitting generations between multiple GPUs.
+- [Model Support](Model-Support) for details about support of different image model types.
+    - [Video Model Support](Video-Model-Support) for details about video model types.
 - TODO: Settings guide (server & user)
 - TODO: Account system
-- [Command line arguments](../Command-Line-Arguments) describes the available command line arguments in detail.
-- [Extensions](../Extensions) for info about how to use extensions.
-    - [Making Extensions](../Making-Extensions) explains how to make extensions.
+- [Command line arguments](Command-Line-Arguments) describes the available command line arguments in detail.
+- [Extensions](Extensions) for info about how to use extensions.
+    - [Making Extensions](Making-Extensions) explains how to make extensions.
     - TODO: Backends (what a 'backend' is, supported options, usage, etc)
-        - [ComfyUI Backend Extension](/src/BuiltinExtensions/ComfyUIBackend/README.md)
-        - Legacy [Auto WebUI Backend Extension](/src/BuiltinExtensions/AutoWebUIBackend/README.md)
+        - [ComfyUI Backend Extension](/mcmonkeyprojects/SwarmUI/tree/master/src/BuiltinExtensions/ComfyUIBackend/README.md)
+        - Legacy [Auto WebUI Backend Extension](/mcmonkeyprojects/SwarmUI/tree/master/src/BuiltinExtensions/AutoWebUIBackend/README.md)
     - TODO: Tools (what a tool is, how to use em, etc)
-        - [GridGenerator](/src/BuiltinExtensions/GridGenerator/README.md)
-        - [ImageBatchTool](/src/BuiltinExtensions/ImageBatchTool/README.md)
+        - [GridGenerator](/mcmonkeyprojects/SwarmUI/tree/master/src/BuiltinExtensions/GridGenerator/README.md)
+        - [ImageBatchTool](/mcmonkeyprojects/SwarmUI/tree/master/src/BuiltinExtensions/ImageBatchTool/README.md)
     - Other:
-        - [Dynamic Thresholding](/src/BuiltinExtensions/DynamicThresholding/README.md)
-- [API](../API) for details about the HTTP&WebSocket network API, to use swarm externally.
-- [Image Metadata Format](../Image-Metadata-Format) for details about the format of metadata Swarm adds to generated images by default.
-- [Privacy](../Privacy) contains notes for privacy-concerned Swarm users.
-- [Troubleshooting](../Troubleshooting) for information about how to solve common problems.
+        - [Dynamic Thresholding](/mcmonkeyprojects/SwarmUI/tree/master/src/BuiltinExtensions/DynamicThresholding/README.md)
+- [API](API) for details about the HTTP&WebSocket network API, to use swarm externally.
+- [Image Metadata Format](Image-Metadata-Format) for details about the format of metadata Swarm adds to generated images by default.
+- [Privacy](Privacy) contains notes for privacy-concerned Swarm users.
+- [Troubleshooting](Troubleshooting) for information about how to solve common problems.

@@ -50,16 +50,16 @@ wget "http://localhost:7801/View/local/raw/2024-05-19/a cat-OfficialStableDiffus
 
 Route documentation is categorized into a few sections:
 
-- [AdminAPI](../APIRoutes.AdminAPI) - Administrative server management APIs.
-- [BackendAPI](../APIRoutes.BackendAPI) - Backend management APIs.
-- [UtilAPI](../APIRoutes.UtilAPI) - General utility APIs.
-- [ModelsAPI](../APIRoutes.ModelsAPI) - API routes related to handling models (including loras, wildcards, etc).
-- [T2IAPI](../APIRoutes.T2IAPI) - Text2Image APIs.
-- [BasicAPIFeatures](../APIRoutes.BasicAPIFeatures) - Basic general API routes, primarily for users and session handling.
+- [AdminAPI](./APIRoutes.AdminAPI) - Administrative server management APIs.
+- [BackendAPI](./APIRoutes.BackendAPI) - Backend management APIs.
+- [UtilAPI](./APIRoutes.UtilAPI) - General utility APIs.
+- [ModelsAPI](./APIRoutes.ModelsAPI) - API routes related to handling models (including loras, wildcards, etc).
+- [T2IAPI](./APIRoutes.T2IAPI) - Text2Image APIs.
+- [BasicAPIFeatures](./APIRoutes.BasicAPIFeatures) - Basic general API routes, primarily for users and session handling.
 - Built-in-Extension APIs:
-    - [GridGeneratorExtension](../APIRoutes.GridGeneratorExtension)
-    - [ComfyUIWebAPI](../APIRoutes.ComfyUIWebAPI)
-    - [ImageBatchToolExtension](../APIRoutes.ImageBatchToolExtension)
+    - [GridGeneratorExtension](./APIRoutes.GridGeneratorExtension)
+    - [ComfyUIWebAPI](./APIRoutes.ComfyUIWebAPI)
+    - [ImageBatchToolExtension](./APIRoutes.ImageBatchToolExtension)
 
 ## GET Routes
 
@@ -74,7 +74,7 @@ The following `GET` routes are also available:
 - `/Output/*.*` - legacy output call format. Do not use.
 - `/Audio/*.*` - Returns saved user audio files (in `Data/Audio`).
 - `/ExtensionFile/(extension)/*.*` - gets a web asset file from an extension.
-- `/ComfyBackendDirect/*.*` - direct pass-through to a comfy instance, if the [ComfyUI Backend Extension](/src/BuiltinExtensions/ComfyUIBackend/README.md) is in use.
+- `/ComfyBackendDirect/*.*` - direct pass-through to a comfy instance, if the [ComfyUI Backend Extension](/mcmonkeyprojects/SwarmUI/tree/master/src/BuiltinExtensions/ComfyUIBackend/README.md) is in use.
 
 ## Example Client (C#)
 

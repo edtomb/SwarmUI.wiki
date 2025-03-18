@@ -24,4 +24,4 @@ SwarmUI is free-and-open-source pure-local runnable software. That means, in sho
     - Notably for example if you use CloudFlare Tunnels, CloudFlare may be able to scan your data.
 - If you open your server to public or external access, remote users of course can read the data available through the Swarm instance.
 - When installing custom nodes or Swarm extensions, they may have their own functionality, which may make remote connections.
-    - For Swarm Extensions, Swarm [has a rule](../Making-Extensions) against unnecessary web connections (but allows necessary ones).
+    - For Swarm Extensions, Swarm [has a rule](./Making-Extensions) against unnecessary web connections (but allows necessary ones).

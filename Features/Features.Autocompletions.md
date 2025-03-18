@@ -4,7 +4,7 @@ When you're typing into a prompt box within Swarm, the **autocompletions engine*
 
 ### Prompt Syntax
 
-The first way it will try to help you is with regards to advanced prompt syntax, as documented in [Basic Usage](../Basic-Usage). As soon as you type the `<` symbol, you'll see suggestions for prompt syntax options:
+The first way it will try to help you is with regards to advanced prompt syntax, as documented in [Basic Usage](./Basic-Usage). As soon as you type the `<` symbol, you'll see suggestions for prompt syntax options:
 
 ![image](https://raw.githubusercontent.com/mcmonkeyprojects/SwarmUI/refs/heads/master/docs/images/autocompletions.png)
 

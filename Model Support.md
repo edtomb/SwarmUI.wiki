@@ -17,7 +17,7 @@
 [Flux.1](#black-forest-labs-flux1-models) | MMDiT | 2024 | Black Forest Labs | 12B | Modern, High Quality |
 [Lumina 2.0](#lumina-2) | NextDiT | 2025 | Alpha-VLLM | 2.6B | Modern, Decent Quality |
 
-- Video models are in [Video Model Support](../Video-Model-Support)
+- Video models are in [Video Model Support](./Video-Model-Support)
 
 - [Alternative Model Formats](#alternative-model-formats)
     - [BnB NF4](#bits-and-bytes-nf4-format-models)
@@ -284,7 +284,7 @@ Parameters and usage is the same as any other normal model.
 
 # Video Models
 
-Video models are documented in [Video Model Support](../Video-Model-Support)
+Video models are documented in [Video Model Support](./Video-Model-Support)
 
 # Alternative Model Formats
 

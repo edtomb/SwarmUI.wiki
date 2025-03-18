@@ -1,6 +1,6 @@
 # SwarmUI API Documentation - ModelsAPI
 
-> This is a subset of the API docs, see [../API](../API) for general info.
+> This is a subset of the API docs, see [../API](./API) for general info.
 
 API routes related to handling models (including loras, wildcards, etc).
 

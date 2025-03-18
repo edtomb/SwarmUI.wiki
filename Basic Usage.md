@@ -80,7 +80,7 @@ Prompting is, primarily, just text input. However, there are some special option
     - If using SDXL or UnClip, you can use *ReVision* by just dragging an image into the prompt box. This will have the model interpret the image (using ClipVision) and include it in the prompt.
     - You can do things like `<random:cat, dog>` to randomly select different options
     - You can type a `<` in the prompt box at any time to see some options
-    - See [Prompt Syntax](../Features.Prompt-Syntax) for more
+    - See [Prompt Syntax](./Features.Prompt-Syntax) for more
 
 ## We Gotta Go Faster: Add More Backends
 
@@ -118,10 +118,10 @@ What's the fun in testing changes one by one, when you can unleash your machine 
 
 ## Combining Features
 
-- Want to use [IP-Adapter](../Features.ImagePrompting) with a [Video](../Features.Video)?
+- Want to use [IP-Adapter](./Features.ImagePrompting) with a [Video](./Features.Video)?
     - No problem! Just... do both! Swarm is so easy it's crazy sometimes - you can just enable multiple different features at the same time, and generally trust Swarm will automatically figure out how to combine them appropriately.
     - If you ever find a case that doesn't work, you can just [file an issue](https://github.com/mcmonkeyprojects/SwarmUI/issues) to get that fixed.
 
 ## Take It Further: Advanced Usage
 
-View more info about advanced usages in the [Advanced Usage](../Advanced-Usage) doc.
+View more info about advanced usages in the [Advanced Usage](./Advanced-Usage) doc.

@@ -1,6 +1,6 @@
 # SwarmUI API Documentation - AdminAPI
 
-> This is a subset of the API docs, see [../API](../API) for general info.
+> This is a subset of the API docs, see [../API](./API) for general info.
 
 Administrative APIs related to server management.
 
